@@ -1,0 +1,123 @@
+/* NASDashboard.css - mirrors DevicesQuarantinedDashboard layout */
+
+.dashboard-nas {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* ── Summary Cards ── */
+.nas-summary-cards {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.nas-summary-card {
+  flex: 1;
+  min-width: 180px;
+  background: #fff;
+  border-radius: 8px;
+  padding: 20px 24px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.nas-card-value {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.nas-card-label {
+  font-size: 0.85rem;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.card-total   { border-left: 4px solid #1890ff; }
+.card-active  { border-left: 4px solid #52c41a; }
+.card-inactive{ border-left: 4px solid #ff4d4f; }
+
+.card-total   .nas-card-value { color: #1890ff; }
+.card-active  .nas-card-value { color: #52c41a; }
+.card-inactive .nas-card-value { color: #ff4d4f; }
+
+/* ── Section container ── */
+.nas-devices-section {
+  background: #fff;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.nas-devices-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.nas-devices-header h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* Status badge */
+.status-badge {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.status-active {
+  background: #f6ffed;
+  color: #52c41a;
+  border: 1px solid #b7eb8f;
+}
+
+.status-inactive {
+  background: #fff1f0;
+  color: #ff4d4f;
+  border: 1px solid #ffa39e;
+}
+
+/* ── Reuse quarantine dashboard shared classes ── */
+/* (quarantined-controls, filter-toggle, toggle-btn, filter-checkboxes,
+    filter-checkbox-label, clear-all-btn, controls-left, controls-right,
+    search-box, table-controls, show-entries, data-table-container,
+    data-table, pagination-container, pagination-info, pagination-controls,
+    export-all-btn, loading-state, spinner, filters-label)
+   These are already defined in DevicesQuarantinedDashboard.css.
+   Only override here if you need NAS-specific styling. */
+
+/* Loading */
+.loading-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  gap: 12px;
+  color: #666;
+}
+
+.spinner {
+  width: 36px;
+  height: 36px;
+  border: 3px solid #f0f0f0;
+  border-top-color: #1890ff;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}

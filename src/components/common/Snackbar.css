@@ -1,0 +1,117 @@
+.snackbar {
+  position: fixed;
+  bottom: -100px;
+  left: 50%;
+  transform: translateX(-50%);
+  min-width: 300px;
+  max-width: 500px;
+  padding: 0;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 9999;
+  transition: bottom 0.3s ease-in-out, opacity 0.3s ease-in-out;
+  opacity: 0;
+}
+
+.snackbar-show {
+  bottom: 24px;
+  opacity: 1;
+}
+
+.snackbar-content {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  color: white;
+}
+
+.snackbar-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.snackbar-message {
+  flex: 1;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.snackbar-close {
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.8;
+  transition: opacity 0.2s;
+  flex-shrink: 0;
+}
+
+.snackbar-close:hover {
+  opacity: 1;
+}
+
+/* Success variant */
+.snackbar-success {
+  background: linear-gradient(135deg, #4caf50 0%, #45a049 100%);
+}
+
+/* Error variant */
+.snackbar-error {
+  background: linear-gradient(135deg, #f44336 0%, #e53935 100%);
+}
+
+/* Warning variant */
+.snackbar-warning {
+  background: linear-gradient(135deg, #ff9800 0%, #fb8c00 100%);
+}
+
+/* Info variant */
+.snackbar-info {
+  background: linear-gradient(135deg, #2196f3 0%, #1e88e5 100%);
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+  .snackbar {
+    min-width: calc(100% - 32px);
+    max-width: calc(100% - 32px);
+    left: 16px;
+    right: 16px;
+    transform: none;
+  }
+  
+  .snackbar-show {
+    bottom: 16px;
+  }
+}
+
+/* Animation for slide-in effect */
+@keyframes slideIn {
+  from {
+    bottom: -100px;
+    opacity: 0;
+  }
+  to {
+    bottom: 24px;
+    opacity: 1;
+  }
+}
+
+@keyframes slideOut {
+  from {
+    bottom: 24px;
+    opacity: 1;
+  }
+  to {
+    bottom: -100px;
+    opacity: 0;
+  }
+}

@@ -1,0 +1,187 @@
+/* Header.css - Clean and reusable header styling */
+
+.header-container {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 16px 24px;
+}
+
+/* Top Row - Location and Actions */
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.notification-btn {
+  color: #616161 !important;
+  padding: 8px !important;
+}
+
+.notification-btn:hover {
+  background-color: #f5f5f5 !important;
+}
+
+.user-avatar {
+  width: 36px !important;
+  height: 36px !important;
+  background-color: #ff9800 !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+}
+
+/* Bottom Row - Title and Controls */
+.header-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.page-title {
+  font-size: 18px !important;
+  font-weight: 600 !important;
+  color: #212121 !important;
+}
+
+.header-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Control Group (Circle Dropdown) */
+.control-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  box-shadow: 0 1px 2px 0 rgba(60,64,67,0.3), 0 1px 3px 1px rgba(60,64,67,0.15);
+}
+
+.control-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #5f6368;
+}
+
+.circle-select-modern {
+  padding: 8px 36px 8px 12px;
+  border: 1px solid #dadce0;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #202124;
+  background: white;
+  background-image: url("data:image/svg+xml,%3Csvg width='10' height='6' viewBox='0 0 10 6' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1L5 5L9 1' stroke='%235f6368' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  appearance: none;
+  cursor: pointer;
+  min-width: 150px;
+  transition: all 0.2s;
+}
+
+.circle-select-modern:hover {
+  border-color: #1967d2;
+  background-color: #f8f9fa;
+}
+
+.circle-select-modern:focus {
+  outline: none;
+  border-color: #1967d2;
+  box-shadow: 0 0 0 2px rgba(25, 103, 210, 0.2);
+}
+
+/* Time Filter Group */
+.time-filter-group {
+  display: flex;
+  gap: 0;
+  background: white;
+  padding: 4px;
+  border-radius: 8px;
+  box-shadow: 0 1px 2px 0 rgba(60,64,67,0.3), 0 1px 3px 1px rgba(60,64,67,0.15);
+}
+
+.time-filter-btn {
+  padding: 8px 18px;
+  border: none;
+  background: transparent;
+  color: #5f6368;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.time-filter-btn:hover {
+  background: #f1f3f4;
+  color: #202124;
+}
+
+.time-filter-btn.active {
+  background: #00B5EF;
+  color: white;
+  box-shadow: 0 1px 2px rgba(25, 103, 210, 0.4);
+}
+
+/* Export Button */
+.export-btn-modern {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  background: white;
+  border: 1px solid #dadce0;
+  border-radius: 8px;
+  color: #5f6368;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 1px 2px 0 rgba(60,64,67,0.3), 0 1px 3px 1px rgba(60,64,67,0.15);
+}
+
+.export-btn-modern:hover {
+  background: #f8f9fa;
+  border-color: #1967d2;
+  color: #1967d2;
+  box-shadow: 0 1px 3px 0 rgba(60,64,67,0.3), 0 4px 8px 3px rgba(60,64,67,0.15);
+}
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .header-container {
+    padding: 12px 16px;
+  }
+
+  .header-top {
+    margin-bottom: 12px;
+  }
+
+  .header-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .header-controls {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .time-btn {
+    padding: 6px 14px !important;
+    font-size: 13px !important;
+  }
+}

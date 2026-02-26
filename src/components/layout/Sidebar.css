@@ -1,0 +1,110 @@
+/* Sidebar.css - Clean and reusable sidebar styling */
+
+.sidebar-drawer {
+  position: fixed;
+  left: 0;
+  top: 0;
+  height: 100vh;
+}
+
+.sidebar-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: #ffffff;
+}
+
+/* Header Section with ICICI Bank Logo */
+.sidebar-header {
+  padding: 20px 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.sidebar-logo {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+}
+
+.logo-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.bank-name {
+  font-size: 20px !important;
+  font-weight: 700 !important;
+  margin-bottom: 4px;
+}
+
+.bank-name-red {
+  color: #d32f2f;
+}
+
+.bank-name-gray {
+  color: #424242;
+  margin-left: 4px;
+}
+
+/* Navigation List */
+.nav-list {
+  flex: 1;
+  padding: 8px !important;
+}
+
+.menu-button {
+  border-radius: 8px !important;
+  margin-bottom: 4px !important;
+  color: #616161 !important;
+  transition: all 0.3s ease !important;
+}
+
+.menu-button:hover {
+  background-color: #f5f5f5 !important;
+}
+
+.menu-button.active {
+  background-color: #00B5EF !important;
+  color: #ffffff !important;
+}
+
+.menu-button.active .menu-icon {
+  color: #ffffff !important;
+}
+
+.menu-icon {
+  min-width: 40px !important;
+  color: #757575 !important;
+}
+
+.menu-button.active .menu-icon {
+  color: #ffffff !important;
+}
+
+/* Logout Section */
+.logout-section {
+  padding: 16px 8px;
+  margin-top: auto;
+}
+
+.logout-button {
+  color: #757575 !important;
+}
+
+.logout-button:hover {
+  background-color: #f5f5f5 !important;
+  color: #d32f2f !important;
+}
+
+.logout-button:hover .menu-icon {
+  color: #d32f2f !important;
+}

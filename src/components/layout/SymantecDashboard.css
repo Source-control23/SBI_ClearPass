@@ -1,0 +1,87 @@
+.symantec-dashboard {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.top-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 20px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px 22px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.03);
+}
+
+.card h4 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: #111827;
+}
+
+.device-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.device-info h2 {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.muted {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.legend {
+  list-style: none;
+  padding: 0;
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  gap: 8px 20px;
+  font-size: 12px;
+}
+
+.legend li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.green { background: #22c55e; }
+.blue { background: #3b82f6; }
+.red { background: #ef4444; }
+.orange { background: #f97316; }
+.yellow { background: #eab308; }
+
+.donut-container {
+  width: 240px;
+  height: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card canvas {
+  max-height: 260px;
+}
+
+.card:last-child canvas {
+  max-height: 300px;
+}
